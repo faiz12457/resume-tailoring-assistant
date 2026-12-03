@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: tailor-existing-resume
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  An editable .docx tailored to the Junior Backend Engineer posting. It keeps the uploaded resume's
+  section order (Career Objective, Education, Academic Projects, Technical Skills, Certifications),
+  leads with the most relevant projects, keeps contact details exactly, and adds no skills, numbers
+  or experience that the resume does not support. The reply lists the real gaps (PostgreSQL, AWS,
+  Redis, automated testing, CI/CD, REST API experience) instead of hiding them.

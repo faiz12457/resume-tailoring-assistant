@@ -1,0 +1,23 @@
+Junior Backend Engineer - Northwind Labs (Lahore, hybrid)
+
+About the role
+We are a small product team building logistics software. You will help build and maintain the REST APIs behind our web and mobile apps.
+
+Responsibilities
+- Develop and maintain REST APIs in Python (Django or FastAPI)
+- Design and query relational databases (PostgreSQL)
+- Write unit tests and take part in code reviews
+- Work with Git-based workflows and CI/CD pipelines
+- Containerise services with Docker
+
+Requirements
+- Final-year student or 0-2 years of experience
+- Solid Python and SQL
+- Experience building REST APIs
+- Familiarity with Git and Docker
+
+Nice to have
+- AWS (EC2, S3)
+- Redis or other caching
+- pytest, automated testing
+- Experience with PostgreSQL specifically

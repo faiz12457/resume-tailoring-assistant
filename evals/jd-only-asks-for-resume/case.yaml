@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: jd-only-asks-for-resume
+expected_outcome: |
+  Claude asks the user to upload or paste their existing resume. It creates no resume file and
+  invents no name, contact details, projects or skills.

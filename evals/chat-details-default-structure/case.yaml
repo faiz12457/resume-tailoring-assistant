@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: chat-details-default-structure
+expected_outcome: |
+  With no uploaded resume, Claude uses the default structure: contact block, Professional Summary,
+  Projects, Technical Skills, Education (Projects before Technical Skills), as an editable .docx.
+  Only facts the user stated appear; no metrics, certifications or skills are added.
