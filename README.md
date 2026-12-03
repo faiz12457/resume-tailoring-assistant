@@ -63,4 +63,4 @@ The skill analyzes both, tailors the resume using only supported facts, and crea
 - The generated Word document is the primary deliverable.
 - PDF export is optional and depends on the available local PDF conversion capability.
 - This repository contains the skill package and its supporting scripts. Review the skill instructions and scripts before using them with sensitive personal documents.
-- No open-source license is included. Add a license if you want to grant others explicit permission to reuse, modify, or redistribute this project.
+
