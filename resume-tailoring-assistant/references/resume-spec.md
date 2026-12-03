@@ -1,6 +1,8 @@
 # Resume spec (input to `scripts/build_resume.py`)
 
-The builder turns one JSON file into an editable .docx. Sections are rendered **in the order given**, which is how an uploaded resume's structure is preserved: list the user's sections in their order, with their heading wording.
+The builder turns one JSON file into an editable .docx. Sections are rendered **in the order
+given**, which is how an uploaded resume's structure is preserved: list the user's sections in
+their order, with their heading wording.
 
 ```json
 {
@@ -58,15 +60,24 @@ All fields except `title`/`text`/`value`/`bullets` are optional; omit rather tha
 
 ## Style choices
 
-- `page`: `a4` or `letter`. Match the uploaded resume's page size; with no upload, use `letter` for US/Canada roles and `a4` elsewhere.
-- Match the uploaded resume's font and approximate sizes where it is a standard ATS-safe font (Calibri, Arial, Times New Roman, Cambria, Garamond, Georgia). Otherwise use Calibri.
-- `heading_case`: `upper` for default structure. For an uploaded resume use whatever it uses (`title` when headings are "Title Case", `as_is` to keep the exact wording and casing).
+- `page`: `a4` or `letter`. Match the uploaded resume's page size; with no upload, use `letter`
+  for US/Canada roles and `a4` elsewhere.
+- Match the uploaded resume's font and approximate sizes where it is a standard ATS-safe font
+  (Calibri, Arial, Times New Roman, Cambria, Garamond, Georgia). Otherwise use Calibri.
+- `heading_case`: `upper` for default structure. For an uploaded resume use whatever it uses
+  (`title` when headings are "Title Case", `as_is` to keep the exact wording and casing).
 - Keep body text 10-11 pt and margins 0.7-1 in. If content is too long, cut words, not size.
 
 ## Contact line
 
-Copy every contact value exactly as the user wrote it. Emails, LinkedIn/GitHub/GitLab/Behance/Medium links, `http(s)://` and `www.` URLs, and portfolio domains in the contact line (e.g. `sara.dev`) are turned into clickable hyperlinks automatically, in the contact line and in any bullet or description. The visible text never changes. Add a `url` to a contact item only when the target must differ from the text. Links are blue and underlined (`style.link_color`, default `0563C1`) so people can tell they are clickable. Include only the items that exist in the source (name, email, phone, location, LinkedIn, GitHub, portfolio). Never add or "fix" one.
+Copy every contact value exactly as the user wrote it. Emails, LinkedIn/GitHub/GitLab/Behance/Medium
+links, `http(s)://` and `www.` URLs, and portfolio domains in the contact line (e.g. `sara.dev`)
+are turned into clickable hyperlinks automatically, in the contact line and in any bullet or description. The visible
+text never changes. Add a `url` to a contact item only when the target must differ from the text. Links
+are blue and underlined (`style.link_color`, default `0563C1`) so people can tell they are clickable. Include only the items that exist in the source (name, email, phone, location, LinkedIn, GitHub, portfolio). Never add or "fix" one.
 
 ## What the builder will not do
 
-No tables, columns, text boxes, images, icons or colours beyond an optional single accent. That is deliberate: it keeps the file machine-readable. If the user's original resume used any of those, tell them the tailored version flattens them for ATS reasons.
+No tables, columns, text boxes, images, icons or colours beyond an optional single accent. That
+is deliberate: it keeps the file machine-readable. If the user's original resume used any of
+those, tell them the tailored version flattens them for ATS reasons.
