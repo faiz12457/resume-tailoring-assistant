@@ -35,15 +35,15 @@ Each Claude account must install its own copy unless the skill is distributed th
 
 ```text
 resume-tailoring-assistant/
-├── SKILL.md
+├── evals/                      # Evaluation resources
 ├── references/
-│   └── resume-spec.md
-└── scripts/
-    ├── extract_resume.py
-    ├── build_resume.py
-    └── check_resume.py
-resume-tailoring-assistant.skill
-README.md
+│   └── resume-spec.md          # JSON format and styling rules for generated resumes
+├── scripts/
+│   ├── extract_resume.py       # Extract resume text and layout information (PDF/DOCX)
+│   ├── build_resume.py         # Generate an editable ATS-friendly DOCX from a JSON spec
+│   └── check_resume.py         # Validate resume content and formatting
+├── SKILL.md                    # Claude Skill instructions and workflow
+└── README.md                   # Project documentation
 ```
 
 ## Local script dependencies
@@ -62,5 +62,4 @@ The skill analyzes both, tailors the resume using only supported facts, and crea
 
 - The generated Word document is the primary deliverable.
 - PDF export is optional and depends on the available local PDF conversion capability.
-- This repository contains the skill package and its supporting scripts. Review the skill instructions and scripts before using them with sensitive personal documents.
-
+- This repository contains the skill instructions and supporting scripts. Review them before using the skill with sensitive personal documents.
